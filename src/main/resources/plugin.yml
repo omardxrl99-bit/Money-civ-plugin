@@ -1,0 +1,11 @@
+name: MoneyCiv
+version: '1.0'
+main: me.civ.MoneyCiv
+api-version: '1.21'
+commands:
+  kit:
+    description: Free DSMP kit every hour
+  shop:
+    description: Open the money shop
+  claude:
+    description: Safe zone tool (op only), use //claude
